@@ -1,0 +1,25 @@
+{
+  "name": "Stavanger Maskin AS",
+  "short_name": "Stavanger",
+  "description": "Stavanger Maskin AS holder til på Hundvåg og gjør grunnarbeid i Stavanger. Ta kontakt og fortell om prosjektet ditt.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f5b400",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
